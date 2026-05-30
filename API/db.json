@@ -1,10 +1,22 @@
 {
   "users": [
     {
-      "name": "Yura",
-      "email": "yura@test.com",
-      "password": "12345",
+      "name": "test",
+      "email": "test@test.com",
+      "password": "1233",
       "id": 1
+    },
+    {
+      "name": "j",
+      "email": "j@gmail.com",
+      "password": "123456",
+      "id": 2
+    },
+    {
+      "name": "testeo",
+      "email": "testeo@gmail.com",
+      "password": "testeo",
+      "id": 3
     }
   ]
 }

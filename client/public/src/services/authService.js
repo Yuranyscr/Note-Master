@@ -1,5 +1,5 @@
 
-const API_URL = "http://localhost:8000/users";
+const API_URL = "http://localhost:3000/users";
 
 export async function registerUser(user) {
   const response = await fetch(API_URL, {
